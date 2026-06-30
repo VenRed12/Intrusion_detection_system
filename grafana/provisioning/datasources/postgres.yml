@@ -1,0 +1,16 @@
+apiVersion: 1
+
+datasources:
+  - name: IDS PostgreSQL
+    uid: ids-postgres
+    type: postgres
+    access: proxy
+    url: postgres:5432
+    database: ids
+    user: ids
+    secureJsonData:
+      password: ids_password
+    jsonData:
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
